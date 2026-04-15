@@ -1,0 +1,16 @@
+{
+  "name": "self-heal-poc",
+  "version": "1.0.0",
+  "description": "Self-Healing CI Agent POC using Claude Code + AWS Bedrock",
+  "scripts": {
+    "test": "jest --verbose",
+    "test:ci": "jest --verbose --no-coverage 2>&1"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/src/**/*.test.js"]
+  }
+}

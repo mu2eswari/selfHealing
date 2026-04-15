@@ -1,0 +1,53 @@
+
+> self-heal-poc@1.0.0 test
+> jest --verbose
+
+FAIL src/calculator.test.js
+  Calculator Tests
+    × adds two positive numbers (3 ms)
+    × adds negative numbers
+    √ adds zero
+    √ subtracts two numbers
+    √ multiplies two numbers (1 ms)
+    √ divides two numbers
+    √ throws error on divide by zero (6 ms)
+
+  ● Calculator Tests › adds two positive numbers
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 5
+    Received: -1
+
+    [0m [90m  6 |[39m
+     [90m  7 |[39m   test([32m'adds two positive numbers'[39m[33m,[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m  8 |[39m     expect(add([35m2[39m[33m,[39m [35m3[39m))[33m.[39mtoBe([35m5[39m)[33m;[39m
+     [90m    |[39m                       [31m[1m^[22m[39m
+     [90m  9 |[39m   })[33m;[39m
+     [90m 10 |[39m
+     [90m 11 |[39m   test([32m'adds negative numbers'[39m[33m,[39m () [33m=>[39m {[0m
+
+      at Object.toBe (src/calculator.test.js:8:23)
+
+  ● Calculator Tests › adds negative numbers
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: -3
+    Received: 1
+
+    [0m [90m 10 |[39m
+     [90m 11 |[39m   test([32m'adds negative numbers'[39m[33m,[39m () [33m=>[39m {
+    [31m[1m>[22m[39m[90m 12 |[39m     expect(add([33m-[39m[35m1[39m[33m,[39m [33m-[39m[35m2[39m))[33m.[39mtoBe([33m-[39m[35m3[39m)[33m;[39m
+     [90m    |[39m                         [31m[1m^[22m[39m
+     [90m 13 |[39m   })[33m;[39m
+     [90m 14 |[39m
+     [90m 15 |[39m   test([32m'adds zero'[39m[33m,[39m () [33m=>[39m {[0m
+
+      at Object.toBe (src/calculator.test.js:12:25)
+
+Test Suites: 1 failed, 1 total
+Tests:       2 failed, 5 passed, 7 total
+Snapshots:   0 total
+Time:        0.561 s
+Ran all test suites.
